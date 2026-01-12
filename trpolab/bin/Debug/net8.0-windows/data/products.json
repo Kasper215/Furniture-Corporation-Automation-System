@@ -1,0 +1,23 @@
+[
+  {
+    "Id": 1,
+    "Article": "1",
+    "Description": "1",
+    "Price": 234,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 2,
+    "Article": "2",
+    "Description": "2",
+    "Price": 444,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 3,
+    "Article": "1",
+    "Description": "\u0413\u0432\u043E\u0437\u0434\u0438 x100",
+    "Price": 500,
+    "PhotoPath": ""
+  }
+]

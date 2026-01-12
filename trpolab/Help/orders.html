@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Заказы - Furniture Corp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Furniture <span>Corp</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="clients.html">Клиенты</a></li>
+                <li><a href="orders.html" class="active">Заказы</a></li>
+                <li><a href="inventory.html">Склад</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Управление Заказами</h1>
+        <p>Центральный модуль системы для полного цикла обработки заказов.</p>
+
+        <div style="display: flex; gap: 30px; margin-top: 40px;">
+            <div style="flex: 2;">
+                <h2>Создание заказа</h2>
+                <ol>
+                    <li>Перейдите в раздел <strong>Заказы</strong> и нажмите <strong>Новый заказ</strong>.</li>
+                    <li>Выберите клиента из выпадающего списка.</li>
+                    <li>Добавьте товары или материалы в спецификацию заказа.</li>
+                    <li>Укажите плановую дату выполнения.</li>
+                    <li>Сохраните заказ.</li>
+                </ol>
+            </div>
+            <div style="flex: 1; background: #FAFAFA; padding: 20px; border-radius: 8px; border: 1px solid #eee;">
+                <h3 style="margin-top: 0; color: #444;">Жизненный цикл</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 10px; border-bottom: 1px solid #ddd; display: flex; align-items: center;">
+                        <span
+                            style="display: block; width: 10px; height: 10px; background: #ddd; border-radius: 50%; margin-right: 10px;"></span>
+                        Новый
+                    </li>
+                    <li style="padding: 10px; border-bottom: 1px solid #ddd; display: flex; align-items: center;">
+                        <span
+                            style="display: block; width: 10px; height: 10px; background: #FFAB00; border-radius: 50%; margin-right: 10px;"></span>
+                        В работе
+                    </li>
+                    <li style="padding: 10px; border-bottom: 1px solid #ddd; display: flex; align-items: center;">
+                        <span
+                            style="display: block; width: 10px; height: 10px; background: #4CAF50; border-radius: 50%; margin-right: 10px;"></span>
+                        Готов
+                    </li>
+                    <li style="padding: 10px; display: flex; align-items: center;">
+                        <span
+                            style="display: block; width: 10px; height: 10px; background: #333; border-radius: 50%; margin-right: 10px;"></span>
+                        Закрыт
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

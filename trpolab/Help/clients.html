@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Клиенты - Furniture Corp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Furniture <span>Corp</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="clients.html" class="active">Клиенты</a></li>
+                <li><a href="orders.html">Заказы</a></li>
+                <li><a href="inventory.html">Склад</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Управление Клиентами</h1>
+        <p style="font-size: 1.1em;">Модуль "Клиенты" позволяет вести полную базу данных ваших контрагентов, сохранять
+            историю взаимодействий и контактные данные.</p>
+
+        <div style="background: #fdfdfd; padding: 20px; border: 1px solid #eee; margin-top: 30px; border-radius: 8px;">
+            <h2 style="margin-top: 0;">Основные операции</h2>
+
+            <h3 style="color: #FFAB00;">1. Добавление нового клиента</h3>
+            <ol>
+                <li>В главном окне нажмите кнопку <strong style="color: #FFAB00;">Добавить</strong>.</li>
+                <li>Заполните обязательные поля:
+                    <ul>
+                        <li>ФИО или Название компании</li>
+                        <li>Контактный телефон</li>
+                        <li>Email адрес</li>
+                    </ul>
+                </li>
+                <li>Нажмите <strong>Сохранить</strong> для записи в базу данных.</li>
+            </ol>
+
+            <h3 style="color: #FFAB00;">2. Редактирование данных</h3>
+            <p>Выберите клиента из списка и нажмите кнопку <strong>Редактировать</strong>. Вы также можете дважды
+                кликнуть по строке таблицы для быстрого открытия карточки клиента.</p>
+        </div>
+
+        <div class="note">
+            <p><strong>Совет:</strong> Используйте строку поиска в верхней части окна для быстрой фильтрации клиентов по
+                имени или телефону.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

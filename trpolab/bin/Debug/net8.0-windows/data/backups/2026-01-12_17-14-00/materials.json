@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Article": "23",
+    "Quantity": 25,
+    "Price": 200
+  },
+  {
+    "Id": 2,
+    "Article": "2345",
+    "Quantity": 10,
+    "Price": 500
+  },
+  {
+    "Id": 3,
+    "Article": "\u0411\u0440\u0443\u0441",
+    "Quantity": 12,
+    "Price": 4000
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "Id": 1,
+    "FullName": "\u041A\u043B\u0438\u0435\u043D\u0442 1",
+    "Contacts": "client1@local.ru"
+  },
+  {
+    "Id": 2,
+    "FullName": "\u041A\u043B\u0438\u0435\u043D\u0442 2",
+    "Contacts": "client2@local.ru"
+  },
+  {
+    "Id": 3,
+    "FullName": "\u041A\u043B\u0438\u0435\u043D\u0442 3",
+    "Contacts": "client3@local.ru"
+  },
+  {
+    "Id": 4,
+    "FullName": "\u041A\u043B\u0438\u0435\u043D\u0442 4",
+    "Contacts": "client4@local.ru"
+  },
+  {
+    "Id": 5,
+    "FullName": "\u041A\u043B\u0438\u0435\u043D\u0442 5",
+    "Contacts": "client5@local.ru"
+  },
+  {
+    "Id": 6,
+    "FullName": "\u041A\u043B\u0438\u0435\u043D\u0442 6",
+    "Contacts": "client6@local.ru"
+  },
+  {
+    "Id": 7,
+    "FullName": "\u041A\u043B\u0438\u0435\u043D\u0442 7",
+    "Contacts": "client7@local.ru"
+  },
+  {
+    "Id": 8,
+    "FullName": "\u041A\u043B\u0438\u0435\u043D\u0442 8",
+    "Contacts": "client8@local.ru"
+  },
+  {
+    "Id": 9,
+    "FullName": "\u041A\u043B\u0438\u0435\u043D\u0442 9",
+    "Contacts": "client9@local.ru"
+  },
+  {
+    "Id": 10,
+    "FullName": "\u041A\u043B\u0438\u0435\u043D\u0442 10",
+    "Contacts": "client10@local.ru"
+  }
+]

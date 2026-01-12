@@ -1,0 +1,18 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=..\help.chm
+Contents file=toc.hhc
+Default topic=index.html
+Display compile progress=No
+Language=0x419 Russian (Russia)
+Title=Справка TrpoLab
+
+[FILES]
+index.html
+getting_started.html
+orders.html
+clients.html
+inventory.html
+style.css
+
+[INFOTYPES]

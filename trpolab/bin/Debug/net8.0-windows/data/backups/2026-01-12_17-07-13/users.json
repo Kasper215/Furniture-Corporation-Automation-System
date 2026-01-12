@@ -1,0 +1,20 @@
+[
+  {
+    "Login": "admin",
+    "Password": "O328i\u002BIclnXhRe8Rt5kloFuGSTat2keayNtK2LVemxy3BgN8ug8YRsZ093x\u002BepAd",
+    "FullName": "\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440",
+    "Role": "\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440"
+  },
+  {
+    "Login": "manager",
+    "Password": "manager",
+    "FullName": "\u041C\u0435\u043D\u0435\u0434\u0436\u0435\u0440",
+    "Role": "\u041C\u0435\u043D\u0435\u0434\u0436\u0435\u0440"
+  },
+  {
+    "Login": "manager",
+    "Password": "manager",
+    "FullName": "\u041F\u0435\u0442\u0440\u043E\u0432",
+    "Role": "\u041C\u0435\u043D\u0435\u0434\u0436\u0435\u0440"
+  }
+]

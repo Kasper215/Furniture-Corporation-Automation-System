@@ -1,0 +1,102 @@
+/* Legacy Styles for CHM Viewer (IE7 compatible) */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF;
+    color: #333333;
+}
+
+h1 {
+    font-size: 18pt;
+    color: #444444;
+    border-bottom: 2px solid #FFAB00;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 14pt;
+    color: #666666;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+h3 {
+    font-size: 12pt;
+    color: #CC8800;
+    /* Darker orange for text */
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+ul,
+ol {
+    margin-bottom: 15px;
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Header Simulation */
+.header {
+    background-color: #F0F0F0;
+    border-bottom: 2px solid #FFAB00;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 12pt;
+}
+
+.logo span {
+    color: #FFAB00;
+}
+
+/* Container */
+.content {
+    padding: 15px;
+}
+
+/* Tables instead of Flexbox/Grid */
+table.layout-table {
+    width: 100%;
+    border: 0;
+}
+
+td.layout-cell {
+    vertical-align: top;
+    padding: 10px;
+}
+
+/* Card simulation */
+.card {
+    border: 1px solid #CCCCCC;
+    background-color: #F9F9F9;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* Notes */
+.note {
+    background-color: #FFF8E1;
+    border: 1px solid #FFE0B2;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+a {
+    color: #FFAB00;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

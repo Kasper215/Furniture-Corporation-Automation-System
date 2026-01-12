@@ -1,0 +1,142 @@
+[
+  {
+    "Id": 1,
+    "Article": "P-001",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 1",
+    "Price": 1050,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 2,
+    "Article": "P-002",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 2",
+    "Price": 1100,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 3,
+    "Article": "P-003",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 3",
+    "Price": 1150,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 4,
+    "Article": "P-004",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 4",
+    "Price": 1200,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 5,
+    "Article": "P-005",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 5",
+    "Price": 1250,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 6,
+    "Article": "P-006",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 6",
+    "Price": 1300,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 7,
+    "Article": "P-007",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 7",
+    "Price": 1350,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 8,
+    "Article": "P-008",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 8",
+    "Price": 1400,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 9,
+    "Article": "P-009",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 9",
+    "Price": 1450,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 10,
+    "Article": "P-010",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 10",
+    "Price": 1500,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 11,
+    "Article": "P-011",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 11",
+    "Price": 1550,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 12,
+    "Article": "P-012",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 12",
+    "Price": 1600,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 13,
+    "Article": "P-013",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 13",
+    "Price": 1650,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 14,
+    "Article": "P-014",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 14",
+    "Price": 1700,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 15,
+    "Article": "P-015",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 15",
+    "Price": 1750,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 16,
+    "Article": "P-016",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 16",
+    "Price": 1800,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 17,
+    "Article": "P-017",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 17",
+    "Price": 1850,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 18,
+    "Article": "P-018",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 18",
+    "Price": 1900,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 19,
+    "Article": "P-019",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 19",
+    "Price": 1950,
+    "PhotoPath": ""
+  },
+  {
+    "Id": 20,
+    "Article": "P-020",
+    "Description": "\u0422\u043E\u0432\u0430\u0440 20",
+    "Price": 2000,
+    "PhotoPath": ""
+  }
+]

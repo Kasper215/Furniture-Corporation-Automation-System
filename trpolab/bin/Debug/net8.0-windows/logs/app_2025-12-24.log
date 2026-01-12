@@ -1,0 +1,138 @@
+[2025-12-24 16:38:45.424] [Info] Application starting
+
+[2025-12-24 16:38:45.474] [Info] Starting data load operation
+
+[2025-12-24 16:38:45.547] [Info] Data loaded successfully: 3 users, 1 clients, 2 orders
+
+[2025-12-24 16:38:56.530] [Warning] Login attempt failed: invalid password for user 'Admin'
+
+[2025-12-24 16:38:59.694] [Warning] Login attempt failed: invalid password for user 'Admin'
+
+[2025-12-24 16:39:03.539] [Warning] Login attempt failed: invalid password for user 'Admin'
+
+[2025-12-24 16:39:04.081] [Info] Login cancelled, application exiting
+
+[2025-12-24 16:39:07.854] [Info] Application starting
+
+[2025-12-24 16:39:07.903] [Info] Starting data load operation
+
+[2025-12-24 16:39:07.973] [Info] Data loaded successfully: 3 users, 1 clients, 2 orders
+
+[2025-12-24 16:39:14.335] [Info] User 'admin' authenticated successfully
+
+[2025-12-24 16:39:14.347] [Info] Starting data save operation
+
+[2025-12-24 16:40:05.376] [Info] Application starting
+
+[2025-12-24 16:40:05.423] [Info] Starting data load operation
+
+[2025-12-24 16:40:05.492] [Info] Data loaded successfully: 3 users, 1 clients, 2 orders
+
+[2025-12-24 16:40:16.276] [Info] User 'admin' authenticated successfully
+
+[2025-12-24 16:40:16.286] [Info] Starting data save operation
+
+[2025-12-24 16:44:44.188] [Info] Application starting
+
+[2025-12-24 16:44:44.236] [Info] Starting data load operation
+
+[2025-12-24 16:44:44.306] [Info] Data loaded successfully: 3 users, 1 clients, 2 orders
+
+[2025-12-24 16:44:51.530] [Info] User 'admin' authenticated successfully
+
+[2025-12-24 16:44:51.539] [Info] Starting data save operation
+
+[2025-12-24 16:44:51.551] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-44-51
+
+[2025-12-24 16:44:51.568] [Info] Data saved successfully
+
+[2025-12-24 16:44:51.568] [Info] Password upgraded to hashed format for user 'admin'
+
+[2025-12-24 16:44:51.606] [Info] User 'admin' logged in successfully
+
+[2025-12-24 16:46:34.942] [Info] Application exiting, saving data
+
+[2025-12-24 16:46:34.943] [Info] Starting data save operation
+
+[2025-12-24 16:46:34.950] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-46-34
+
+[2025-12-24 16:46:34.953] [Info] Data saved successfully
+
+[2025-12-24 16:46:34.953] [Info] Application closed successfully
+
+[2025-12-24 16:46:45.202] [Info] Application starting
+
+[2025-12-24 16:46:45.248] [Info] Starting data load operation
+
+[2025-12-24 16:46:45.318] [Info] Data loaded successfully: 3 users, 1 clients, 2 orders
+
+[2025-12-24 16:46:51.805] [Info] User 'admin' authenticated successfully
+
+[2025-12-24 16:46:51.850] [Info] User 'admin' logged in successfully
+
+[2025-12-24 16:47:15.836] [Info] Starting data save operation
+
+[2025-12-24 16:47:15.846] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-47-15
+
+[2025-12-24 16:47:15.861] [Info] Data saved successfully
+
+[2025-12-24 16:47:15.869] [Info] Created order #3 for client Иванов
+
+[2025-12-24 16:47:43.823] [Info] Starting data save operation
+
+[2025-12-24 16:47:43.830] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-47-43
+
+[2025-12-24 16:47:43.834] [Info] Data saved successfully
+
+[2025-12-24 16:47:43.840] [Info] Order #3 sent to production
+
+[2025-12-24 16:48:02.178] [Info] Starting data save operation
+
+[2025-12-24 16:48:02.184] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-48-02
+
+[2025-12-24 16:48:02.188] [Info] Data saved successfully
+
+[2025-12-24 16:48:02.196] [Info] Added new client: AGAGFA
+
+[2025-12-24 16:48:48.708] [Info] Starting data save operation
+
+[2025-12-24 16:48:48.716] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-48-48
+
+[2025-12-24 16:48:48.719] [Info] Data saved successfully
+
+[2025-12-24 16:49:14.754] [Info] Starting data save operation
+
+[2025-12-24 16:49:14.761] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-49-14
+
+[2025-12-24 16:49:14.764] [Info] Data saved successfully
+
+[2025-12-24 16:49:59.119] [Info] Starting data save operation
+
+[2025-12-24 16:49:59.126] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-49-59
+
+[2025-12-24 16:49:59.129] [Info] Data saved successfully
+
+[2025-12-24 16:50:51.583] [Info] Starting data save operation
+
+[2025-12-24 16:50:51.592] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-50-51
+
+[2025-12-24 16:50:51.595] [Info] Data saved successfully
+
+[2025-12-24 16:50:57.763] [Info] Starting data save operation
+
+[2025-12-24 16:50:57.770] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-50-57
+
+[2025-12-24 16:50:57.773] [Info] Data saved successfully
+
+[2025-12-24 16:50:57.779] [Info] Order #3 shipped
+
+[2025-12-24 16:51:03.529] [Info] Application exiting, saving data
+
+[2025-12-24 16:51:03.529] [Info] Starting data save operation
+
+[2025-12-24 16:51:03.537] [Debug] Backup created at C:\Users\danii\source\repos\university-labs\lab2\trpolab\bin\Debug\net8.0-windows\data\backups\2025-12-24_16-51-03
+
+[2025-12-24 16:51:03.540] [Info] Data saved successfully
+
+[2025-12-24 16:51:03.540] [Info] Application closed successfully
+

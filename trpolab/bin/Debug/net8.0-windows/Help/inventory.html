@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Склад - Furniture Corp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Furniture <span>Corp</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="clients.html">Клиенты</a></li>
+                <li><a href="orders.html">Заказы</a></li>
+                <li><a href="inventory.html" class="active">Склад</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Склад и Производство</h1>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px;">
+            <div
+                style="background: #fff; border: 1px solid #eee; padding: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.02);">
+                <h2 style="margin-top: 0; color: #FFAB00;">Складской Учет</h2>
+                <p>Мониторинг текущих остатков в реальном времени.</p>
+                <ul>
+                    <li><strong>Материалы</strong>: Дерево, фурнитура, ткань и другие компоненты.</li>
+                    <li><strong>Продукция</strong>: Готовая мебель, ожидающая отгрузки.</li>
+                </ul>
+                <p>При достижении критического минимума остатков, система автоматически уведомляет менеджера о
+                    необходимости закупки.</p>
+            </div>
+
+            <div
+                style="background: #fff; border: 1px solid #eee; padding: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.02);">
+                <h2 style="margin-top: 0; color: #FFAB00;">Производство</h2>
+                <p>Учет производственных операций и списания материалов.</p>
+                <div class="note" style="margin-top: 20px;">
+                    <p>Регистрация выпуска продукции автоматически списывает материалы согласно технологической карте.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

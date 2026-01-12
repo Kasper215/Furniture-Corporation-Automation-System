@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Главная - Furniture Corp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Furniture <span>Corp</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="clients.html">Клиенты</a></li>
+                <li><a href="orders.html">Заказы</a></li>
+                <li><a href="inventory.html">Склад</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Добро пожаловать в Furniture Corporation</h1>
+        <p style="font-size: 1.1em; color: #666;">
+            Современная система автоматизации мебельного производства. Управляйте заказами, клиентами и складом в едином
+            интерфейсе.
+        </p>
+
+        <div class="flex-center" style="margin-top: 40px; align-items: flex-start;">
+            <div style="flex: 1;">
+                <h2>Начало работы</h2>
+                <p>Узнайте, как быстро начать работу с системой, настроить профили пользователей и создать первый заказ.
+                </p>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="#" class="btn btn-primary js-download-btn">Скачать приложение</a>
+                    <a href="getting_started.html" class="btn"
+                        style="background: #fff; color: #FFAB00 !important; border: 2px solid #FFAB00;">Изучить
+                        руководство</a>
+                </div>
+            </div>
+            <div style="flex: 1;">
+                <div class="note">
+                    <p><strong>Новое в версии 2.0:</strong> Обновленный интерфейс, улучшенная скорость работы и новые
+                        отчеты.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="margin-top: 50px;">Основные модули</h2>
+        <ul class="clean-list grid-2">
+            <li class="card">
+                <h3>Клиенты</h3>
+                <p>База данных всех ваших контрагентов с историей заказов.</p>
+                <a href="clients.html">Перейти к разделу &rarr;</a>
+            </li>
+            <li class="card">
+                <h3>Заказы</h3>
+                <p>Полный цикл обработки заказов: от создания до отгрузки.</p>
+                <a href="orders.html">Перейти к разделу &rarr;</a>
+            </li>
+        </ul>
+    </div>
+    <!-- Server Status Widget -->
+    <div id="server-status" class="server-status-widget">
+        <span id="status-dot" class="status-dot"></span>
+        <span id="status-text">Подключение...</span>
+    </div>
+
+    <!-- Backend Script -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
